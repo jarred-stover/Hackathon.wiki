@@ -1,2 +1,12 @@
 Welcome to the Hackathon wiki!
 [PRISM_Presenter_Explainer.docx](https://github.com/user-attachments/files/33686695/PRISM_Presenter_Explainer.docx)
+[02_build_baselines.sql](https://github.com/user-attachments/files/33687448/02_build_baselines.sql)
+[03_analyze_current_runs.sql](https://github.com/user-attachments/files/33687449/03_analyze_current_runs.sql)
+[04_create_agent_tools.sql](https://github.com/user-attachments/files/33687451/04_create_agent_tools.sql)
+[evaluation-questions.json](https://github.com/user-attachments/files/33687452/evaluation-questions.json)
+[PRISM_DATA_GENERATION_SPEC.md](https://github.com/user-attachments/files/33687453/PRISM_DATA_GENERATION_SPEC.md)
+[PRISM_MVP_BUILD_PROMPT.md](https://github.com/user-attachments/files/33687455/PRISM_MVP_BUILD_PROMPT.md)
+[PRISM_Team_Use_Case_and_POC_Guide.docx](https://github.com/user-attachments/files/33687456/PRISM_Team_Use_Case_and_POC_Guide.docx)
+[prism-agent-instructions.md](https://github.com/user-attachments/files/33687459/prism-agent-instructions.md)
+[tool-contracts.json](https://github.com/user-attachments/files/33687460/tool-contracts.json)
+[Use Case and Data Prompt.docx](https://github.com/user-attachments/files/33687462/Use.Case.and.Data.Prompt.docx)
