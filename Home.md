@@ -1,4 +1,4 @@
-Welcome to the Hackathon wiki!
+Welcome to the wiki!
 [PRISM_Presenter_Explainer.docx](https://github.com/user-attachments/files/33686695/PRISM_Presenter_Explainer.docx)
 [02_build_baselines.sql](https://github.com/user-attachments/files/33687448/02_build_baselines.sql)
 [03_analyze_current_runs.sql](https://github.com/user-attachments/files/33687449/03_analyze_current_runs.sql)
